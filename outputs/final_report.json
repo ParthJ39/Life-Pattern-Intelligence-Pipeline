@@ -1,0 +1,139 @@
+{
+  "themes": [
+    {
+      "theme_label": "Balanced Task Management Walk",
+      "representative_entries": [
+        "d_001",
+        "d_002",
+        "d_003",
+        "d_006",
+        "d_007"
+      ],
+      "keywords": [
+        "tasks",
+        "mentally",
+        "laptop",
+        "meetings",
+        "manageable",
+        "planning",
+        "slightly",
+        "upcoming"
+      ],
+      "cluster_confidence": 0.763
+    },
+    {
+      "theme_label": "Slow Mood & Cozy Preparedness",
+      "representative_entries": [
+        "d_005",
+        "d_009",
+        "d_012",
+        "d_018",
+        "d_019"
+      ],
+      "keywords": [
+        "quiet",
+        "slow",
+        "mood",
+        "prepared",
+        "about",
+        "small",
+        "cooked",
+        "light"
+      ],
+      "cluster_confidence": 0.77
+    },
+    {
+      "theme_label": "Warmth in the Cold of Tasks",
+      "representative_entries": [
+        "d_013",
+        "d_014",
+        "d_015",
+        "d_016",
+        "d_017"
+      ],
+      "keywords": [
+        "cold",
+        "slightly",
+        "warm",
+        "open",
+        "tasks",
+        "mild",
+        "throat",
+        "irritation"
+      ],
+      "cluster_confidence": 0.787
+    },
+    {
+      "theme_label": "Laughter Over Shared Stories",
+      "representative_entries": [
+        "d_004",
+        "d_010",
+        "d_011",
+        "d_025"
+      ],
+      "keywords": [
+        "friends",
+        "met",
+        "movie",
+        "friend",
+        "brought",
+        "room",
+        "laugh",
+        "table"
+      ],
+      "cluster_confidence": 0.799
+    }
+  ],
+  "temporal_evolution": [
+    {
+      "week": 40,
+      "dominant_theme": "Balanced Task Management Walk",
+      "mood_trend": "improving",
+      "anomalies": [],
+      "micro_insight": "Dominated by 'Balanced Task Management Walk' with improving mood."
+    },
+    {
+      "week": 41,
+      "dominant_theme": "Balanced Task Management Walk",
+      "mood_trend": "declining",
+      "anomalies": [],
+      "micro_insight": "Dominated by 'Balanced Task Management Walk' with declining mood."
+    },
+    {
+      "week": 42,
+      "dominant_theme": "Warmth in the Cold of Tasks",
+      "mood_trend": "declining",
+      "anomalies": [],
+      "micro_insight": "Dominated by 'Warmth in the Cold of Tasks' with declining mood."
+    },
+    {
+      "week": 43,
+      "dominant_theme": "Balanced Task Management Walk",
+      "mood_trend": "improving",
+      "anomalies": [],
+      "micro_insight": "Dominated by 'Balanced Task Management Walk' with improving mood."
+    },
+    {
+      "week": 44,
+      "dominant_theme": "Balanced Task Management Walk",
+      "mood_trend": "improving",
+      "anomalies": [],
+      "micro_insight": "Dominated by 'Balanced Task Management Walk' with improving mood."
+    }
+  ],
+  "pattern_cycles": {
+    "weekly_cycle_detected": true,
+    "description": "No strong weekly cycle detected."
+  },
+  "motifs_graph": "outputs/charts/motifs.png",
+  "timelines_visualization": "outputs/charts/timeline.png",
+  "weekly_radar_chart": "outputs/charts/radar.png",
+  "macro_insight": "Your emotional journey has been one of gentle resilience, with a growing sense of calm and preparedness guiding you through shifts. The slow mood has allowed you to build a foundation of stability, and your improving trend shows a quiet strength in navigating change.",
+  "predictive_insight": "Next week may bring subtle shifts in energy, but your grounded approach and movement practice will support you in staying centered.",
+  "safety_notes": [
+    "You are doing amazing by prioritizing self-care and staying connected to your inner rhythm.",
+    "Your movement practice is a powerful anchor—trust it to carry you through any uncertainty.",
+    "You have the courage to face big changes, and that deserves deep recognition and kindness.",
+    "Your emotional stability is a testament to your inner strength and resilience."
+  ]
+}

@@ -1,0 +1,267 @@
+[
+  {
+    "entry_id": "d_001",
+    "date": "2025-10-01",
+    "text": "Started the month with a long planning meeting that stretched more than expected. Felt slightly overwhelmed as the team discussed the upcoming performance review cycle. I tried to organize my tasks but kept switching between priorities. Toward the evening, I forced myself to step out for a small walk which helped settle my thoughts. Ended the day feeling mentally cluttered but determined to keep things together.",
+    "voice_transcript": "Today was packed. Too many tasks and the review is on my mind. Took a walk in the evening to clear my head.",
+    "image_caption": "A lit laptop surrounded by scattered sticky notes and a coffee mug.",
+    "location_city": "Mumbai"
+  },
+  {
+    "entry_id": "d_002",
+    "date": "2025-10-02",
+    "text": "Work moved faster today and the pressure felt more concentrated. I spent most of the afternoon revising a dashboard for tomorrow’s check-in, worried it might not meet expectations. My shoulders felt tense through the day. I skipped the gym because of late meetings, which added a tiny frustration. Still, I closed a couple of important tasks, which gave some relief.",
+    "voice_transcript": "Work was intense. I couldn’t make it to the gym. Finished a few tasks though, so not entirely bad.",
+    "image_caption": "A dim office hallway with someone leaving late in the evening.",
+    "location_city": "Mumbai"
+  },
+  {
+    "entry_id": "d_003",
+    "date": "2025-10-03",
+    "text": "The day began smoothly but spiraled a bit after lunch when a data inconsistency showed up in my report. I had to re-run everything, which added panic. I messaged a teammate for help and we sorted it out eventually. Emotionally it felt like I was firefighting the whole day. I rewarded myself with a simple dinner and some music.",
+    "voice_transcript": "Busy, messy day. Had to redo a bunch of work but at least it got fixed.",
+    "image_caption": "A notebook with scribbled corrections and a laptop running queries.",
+    "location_city": "Mumbai"
+  },
+  {
+    "entry_id": "d_004",
+    "date": "2025-10-04",
+    "text": "Saturday brought a bit of breathing room. Met a close friend for coffee and ended up talking for hours. It felt grounding to disconnect from work and laugh freely. I noticed how much I needed that social energy. By evening I felt recharged and lighter.",
+    "voice_transcript": "Met a friend after a long time. Really helped reset my head.",
+    "image_caption": "Two cups of cappuccino on a wooden café table with sunlight streaming in.",
+    "location_city": "Mumbai"
+  },
+  {
+    "entry_id": "d_005",
+    "date": "2025-10-05",
+    "text": "Sunday felt slow and cozy. I cooked a simple breakfast and did some light stretching. Spent part of the afternoon organizing my room, which surprisingly lifted my mood. Prepared mentally for the week ahead without stressing about it too much. It felt like a soft reset.",
+    "voice_transcript": "Nice quiet Sunday. Cleaned my room, stretched a bit, and just chilled.",
+    "image_caption": "Sunlit bedroom corner with neatly stacked books and plants.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_006",
+    "date": "2025-10-06",
+    "text": "The workweek kicked off with multiple sync-ups. I felt the pressure returning almost immediately. There was subtle anxiety about the performance cycle, but I managed to stay focused. I skipped lunch while working on a metric explanation. Not the healthiest habit, but I didn’t notice time passing.",
+    "voice_transcript": "Work hit hard today. Barely had time for lunch but somehow got through.",
+    "image_caption": "A half-empty coffee and a screen full of charts.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_007",
+    "date": "2025-10-07",
+    "text": "More fire-drills today as ad-hoc analysis requests kept coming. I felt the weight of expectations increasing and found myself double-checking every detail. It made me mentally exhausted. I tried breathing exercises during a break and that gave short relief.",
+    "voice_transcript": "Endless requests today. Exhausting. Did a bit of breathing to calm down.",
+    "image_caption": "A chair pushed back slightly as if someone just stepped away to breathe.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_008",
+    "date": "2025-10-08",
+    "text": "Major deadline day. I barely moved from my desk for hours. My heart was racing as I tried to patch a mistake right before the submission. The whole experience felt like a spike in stress. By evening I felt drained, both mentally and physically. Ordered dinner and crashed early.",
+    "voice_transcript": "Huge deadline chaos today. Stress was through the roof. Just crashed afterward.",
+    "image_caption": "Bright screen with a loading bar during a late-evening upload.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_009",
+    "date": "2025-10-09",
+    "text": "A calmer day compared to yesterday’s storm. I felt a mix of relief and fatigue. Reviewed feedback from the submission and it seemed fine. Took a short walk after dinner to unwind and allow my mind to decompress.",
+    "voice_transcript": "Today felt lighter. Still tired but at least the big stuff is done.",
+    "image_caption": "Evening street lights during a quiet walk.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_010",
+    "date": "2025-10-10",
+    "text": "Friday brought a bit more balance. Some leftover work but nothing too heavy. A friend suggested meeting later tonight but I felt too worn out after the week. Stayed in instead. Watched a movie and gave myself a break.",
+    "voice_transcript": "Could’ve met friends but honestly I needed rest more.",
+    "image_caption": "A dimly lit living room with a movie paused on-screen.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_011",
+    "date": "2025-10-11",
+    "text": "Spent Saturday with two college friends. We tried a new restaurant and reminisced about old days. It felt refreshing to laugh without thinking about work. Momentum from the week faded as the day progressed. I felt socially replenished.",
+    "voice_transcript": "Great day with friends. Much needed.",
+    "image_caption": "A table filled with street-style fusion dishes.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_012",
+    "date": "2025-10-12",
+    "text": "Had a slow start. Tried doing a home workout but felt unusually tired. Maybe the week caught up with me. Spent time reorganizing my food shelf and doing small chores. The day felt peaceful overall.",
+    "voice_transcript": "Sleepy Sunday. Tried exercising but energy was low.",
+    "image_caption": "A yoga mat half-rolled on the floor beside a water bottle.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_013",
+    "date": "2025-10-13",
+    "text": "Woke up with mild throat irritation but brushed it aside. Work was steady but I could feel my concentration dipping more than usual. Took extra breaks today. Kept coughing lightly in meetings which was annoying. Ended the day slightly fatigued.",
+    "voice_transcript": "Feeling a bit under the weather. Work was okay but tiring.",
+    "image_caption": "A cup of warm ginger tea beside an open notebook.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_014",
+    "date": "2025-10-14",
+    "text": "The throat irritation got a bit worse today. I pushed through work but felt drained. I canceled my evening workout to rest instead. The team discussion was productive though, and that lifted my spirits slightly.",
+    "voice_transcript": "Cold feels like it’s developing. Trying to take it easy.",
+    "image_caption": "A box of tissues and a laptop open to a meeting screen.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_015",
+    "date": "2025-10-15",
+    "text": "Definitely down with a cold. Head felt heavy through the day. I informed my manager and slowed down my pace. The reduced energy made even simple tasks feel stretched. Took a long nap post-work.",
+    "voice_transcript": "Cold has hit properly. Low energy but managing small tasks.",
+    "image_caption": "A bedside table with medicines and a glass of water.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_016",
+    "date": "2025-10-16",
+    "text": "Still not fully recovered. Worked only on essential tasks. Tried drinking warm water throughout the day. I kept feeling drowsy which made focusing tough. Decided to sleep early.",
+    "voice_transcript": "Still down. Can't focus well. Just resting.",
+    "image_caption": "Curtains drawn, a dark room with soft yellow lamp light.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_017",
+    "date": "2025-10-17",
+    "text": "Symptoms peaked today. Body ache and a mild fever kicked in. I applied for a half-day leave and slept most of the afternoon. Emotionally I felt a bit dull and frustrated, but reminded myself it’s temporary.",
+    "voice_transcript": "Worst day of the cold. Just slept a lot.",
+    "image_caption": "Warm blanket pulled up near a window slightly open for airflow.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_018",
+    "date": "2025-10-18",
+    "text": "Woke up slightly better but still low energy. Avoided going out even though it’s Saturday. Ordered soup and read a few pages of a book. It was a quiet day but I missed the social buzz.",
+    "voice_transcript": "Still recovering. Stayed inside and took it slow.",
+    "image_caption": "A bowl of soup beside a partly read paperback.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_019",
+    "date": "2025-10-19",
+    "text": "Felt noticeably better today. Managed some stretching and light cleaning. The afternoon sun improved my mood. Prepared a small meal and regained a bit of appetite. A calm, healing Sunday.",
+    "voice_transcript": "Starting to feel okay again. More energetic than yesterday.",
+    "image_caption": "Sunlight hitting a clean desk with a folded blanket nearby.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_020",
+    "date": "2025-10-20",
+    "text": "Back to work with slightly low stamina but manageable focus. Caught up on pending tasks but made sure not to overdo it. Felt proud of pacing myself well. By evening, I felt mentally stable again.",
+    "voice_transcript": "First day back properly. Still slow but manageable.",
+    "image_caption": "A laptop showing a tidy task list with items checked off.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_021",
+    "date": "2025-10-21",
+    "text": "Steady day with moderate workload. I still coughed occasionally but energy was decent. Had a nice moment chatting with a coworker which lightened the atmosphere. Emotionally I felt back to normal.",
+    "voice_transcript": "Work was manageable. Feeling better emotionally now.",
+    "image_caption": "A half-filled bottle of warm water on a desk near a notebook.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_022",
+    "date": "2025-10-22",
+    "text": "Meetings took most of the day but I handled them without much strain. Some mild anxiety resurfaced when discussing upcoming deliverables, but I kept my cool. Walked for 15 minutes in the evening which helped reset my mood.",
+    "voice_transcript": "Meetings all day. A bit anxious but overall okay.",
+    "image_caption": "Walking path at sunset with long shadows.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_023",
+    "date": "2025-10-23",
+    "text": "A busy but productive Thursday. I got into a deep focus mode for a couple of hours which felt satisfying. Noticed some leftover fatigue from last week but nothing serious. Looking forward to the weekend already.",
+    "voice_transcript": "Good productive day. Just a bit tired.",
+    "image_caption": "A desk with a glowing monitor and headphones placed neatly.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_024",
+    "date": "2025-10-24",
+    "text": "Friday was lighthearted. Wrapped up work early and watched a few funny videos to unwind. A friend messaged about meeting tomorrow which lifted my mood. Feeling upbeat for the weekend.",
+    "voice_transcript": "Chill Friday. Excited for tomorrow.",
+    "image_caption": "Phone buzzing with a message notification on a table.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_025",
+    "date": "2025-10-25",
+    "text": "Met friends at a mall and we watched a movie together. Lots of laughter and good food. I felt socially energized after a while. The week’s stress seemed to melt away. Reached home tired but happy.",
+    "voice_transcript": "Fun movie with friends. Great day overall.",
+    "image_caption": "Group selfie blurred slightly with bright theatre lights behind.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_026",
+    "date": "2025-10-26",
+    "text": "A relaxed Sunday. Did laundry, cooked lunch, and listened to music. Felt gratitude for small routines. Thought briefly about the upcoming week but didn’t let it stress me.",
+    "voice_transcript": "Quiet Sunday again. Nice and calming.",
+    "image_caption": "Fresh laundry drying near a sunny window.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_027",
+    "date": "2025-10-27",
+    "text": "The workweek began with new tasks, but I handled them better than earlier this month. Felt more confident. Had a short but meaningful chat with my manager about expectations. That helped clarify some things.",
+    "voice_transcript": "Work was okay today. Feeling clearer about things.",
+    "image_caption": "Open laptop with a to-do list app showing green ticks.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_028",
+    "date": "2025-10-28",
+    "text": "Some challenging analysis today but not overly stressful. I paced myself well and took short breaks. Went for a 10-minute walk after dinner. Felt composed and steady overall.",
+    "voice_transcript": "Steady day. Good balance today actually.",
+    "image_caption": "Street outside the apartment glowing under streetlights.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_029",
+    "date": "2025-10-29",
+    "text": "The day was filled with upcoming quarter planning discussions. Mild stress returned but I handled it better this time. Grabbed a small snack break with a teammate which lifted my mood.",
+    "voice_transcript": "Planning meetings today. A bit tense but manageable.",
+    "image_caption": "Office pantry shelf with packaged snacks and cups.",
+    "location_city": "Mumbai"
+  },
+
+  {
+    "entry_id": "d_030",
+    "date": "2025-10-30",
+    "text": "Closed the month with a sense of balance. Wrapped up loose tasks and prepared outlines for next week. Realized the month had a mix of stress, illness, recovery, and social warmth. Felt grateful that the last week ended on a stable note.",
+    "voice_transcript": "Good end to the month. Feeling more stable now.",
+    "image_caption": "A sunset view from the balcony with a cup of tea.",
+    "location_city": "Mumbai"
+  }
+]

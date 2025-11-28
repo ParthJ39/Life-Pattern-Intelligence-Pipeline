@@ -1,0 +1,12 @@
+torch
+requests
+numpy
+pandas
+seaborn
+matplotlib
+scipy
+scikit-learn
+sentence-transformers
+vaderSentiment
+tqdm
+pydantic
